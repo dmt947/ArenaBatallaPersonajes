@@ -1,13 +1,5 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
 package modelo;
 
-/**
- *
- * @author SUN
- */
 public abstract class PersonajeBase {
 
     protected String id;
@@ -43,15 +35,15 @@ public abstract class PersonajeBase {
     public abstract String ejecutarHabilidadEspecial(PersonajeBase objetivo);
 
     public abstract String getTipoClase();
-    
-    public String getId(){
+
+    public String getId() {
         return id;
     }
-    
+
     public void setId(String id) {
         this.id = id;
     }
-    
+
     public String getNombre() {
         return nombre;
     }
@@ -116,4 +108,3 @@ public abstract class PersonajeBase {
         this.rutaImagen = rutaImagen;
     }
 }
-
